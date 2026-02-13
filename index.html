@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Lover - Onsite 3</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header id="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>FOOD<span>LOVER</span></h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <i id="dark-mode-toggle" class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-overlay">
+            <div class="container hero-content">
+                <h1 class="fade-in">Experience the Taste of <span>Excellence</span></h1>
+                <p>Discover the finest ingredients and traditional recipes prepared by world-class chefs.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn-main">View Menu</a>
+                    <a href="#contact" class="btn-outline">Book a Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers">
+        <div class="container">
+            <div class="title">
+                <h2>Our Special Offers</h2>
+                <p>More than 25+ years of experience</p>
+            </div>
+            <div class="offers-items-wrapper">
+                <div class="offers-items">
+                    <div class="offer-item">
+                        <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?w=400"
+                            alt="Quattro Pasta">
+                        <div>
+                            <h3>Quattro Pasta</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                            <p><del>$ 55.00</del> <span class="primary-text">$18.00</span></p>
+                        </div>
+                    </div>
+                    <div class="offer-item">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400"
+                            alt="Vegetarian Pasta">
+                        <div>
+                            <h3>Vegetarian Pasta</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                            <p><del>$ 55.00</del> <span class="primary-text">$18.00</span></p>
+                        </div>
+                    </div>
+                    <div class="offer-item">
+                        <img src="https://images.unsplash.com/photo-1516100882582-96c3a05fe590?w=400"
+                            alt="Gluten-Free Pasta">
+                        <div>
+                            <h3>Gluten-Free Pasta</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                            <p><del>$ 55.00</del> <span class="primary-text">$18.00</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="menu">
+        <div class="container">
+            <div class="title">
+                <h2 class="text-primary">Our Special Menu</h2>
+                <p class="text-primary">Order two and get third for free</p>
+            </div>
+            <div class="menu-items">
+                <div class="menu-items-left"></div>
+                <div class="menu-items-right"></div>
+            </div>
+            <button class="btn btn-third"><a href="#">Explore Full Menu</a></button>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <div class="title">
+                <h2>Our Food Gallery</h2>
+                <p>Taste with your eyes first</p>
+                <br><br><br>
+            </div>
+            <div class="img-gallery-bento">
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800" alt="gallery1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600" alt="gallery2">
+                </div>
+                <div class="gallery-item tall">
+                    <img src="https://img.freepik.com/premium-photo/photorealistic-image-bowl-chana-masala-white-background_1039762-428.jpg"
+                        alt="gallery3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="gallery4">
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800" alt="gallery5">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=600" alt="gallery6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="boxContainer">
+        <div id="boxItem">
+            <i id="prevBtn" class="fa-solid fa-circle-left fa-2x"></i>
+            <i id="closeBtn" class="fa-solid fa-circle-xmark fa-2x"></i>
+            <i id="nextBtn" class="fa-solid fa-circle-right fa-2x"></i>
+        </div>
+    </div>
+
+    <section id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div>
+                        <h3>ADDRESS</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Minya, Samalout, Egypt</p>
+                        <p><i class="fa-solid fa-phone"></i> Phone: +201023046551</p>
+                        <p><i class="fa-regular fa-envelope"></i> ah.wa.ah12@gmail.com</p>
+                    </div>
+                    <div>
+                        <h3>WORKING HOURS</h3>
+                        <p>8:00 am to 11:00 pm on Weekdays</p>
+                        <p>11:00 am to 1:00 am on Weekends</p>
+                    </div>
+                    <div>
+                        <h3>FOLLOW US</h3>
+                        <a href="https://www.facebook.com/share/1Mbu3sapWH/"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/ahmedwalid_96?igsh=MTA3OGMyZHM2emYzZw=="><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <form id="contactForm" action="https://formsubmit.co/ah.wa.ah12@gmail.com" method="POST">
+
+                    <input type="text" name="name" id="name" placeholder="Full Name" required>
+                    <div id="name-error" class="error-msg"></div>
+
+                    <input type="email" name="email" id="email" placeholder="Email Address" required>
+                    <div id="email-error" class="error-msg"></div>
+
+                    <input type="text" name="subject" id="subject" placeholder="Subject">
+                    <div id="subject-error" class="error-msg"></div>
+                    <input type="hidden" name="_captcha" value="false">
+                    <textarea name="message" id="message" rows="5" placeholder="Message" required></textarea>
+                    <div id="message-error" class="error-msg"></div>
+
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+                <!-- <form id="contactForm" action="https://formspree.io/f/ah.wa.ah12@gmail.com" method="POST">
+                    <input type="text" name="name" id="name" placeholder="Full Name" required>
+                    <div id="name-error" class="error-msg"></div>
+
+                    <input type="email" name="email" id="email" placeholder="Email Address" required>
+                    <div id="email-error" class="error-msg"></div>
+
+                    <input type="text" name="subject" id="subject" placeholder="Subject">
+                    <div id="subject-error" class="error-msg"></div>
+
+                    <textarea name="message" id="message" rows="5" placeholder="Message" required></textarea>
+                    <div id="message-error" class="error-msg"></div>
+
+                    <button type="submit">SEND MESSAGE</button>
+                </form> -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-white fw-bolder text-center w-100 bg-black"
+        style="background: black; color: white; padding: 20px; text-align: center;">
+        2025 &copy; Made By Ahmed Walid
+    </footer>
+</body>
+
+</html>
